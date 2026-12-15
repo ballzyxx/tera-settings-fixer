@@ -1,0 +1,13 @@
+{
+    "disableAutoUpdate": false,
+    "servers": [
+        "https://raw.githubusercontent.com/ballzyxx/tera-settings-fixer/main/"
+    ],
+    "author": "HSDN",
+    "name": "tera-settings-fixer",
+    "options": {
+        "guiName": "Settings Fixer"
+    },
+    "description": "Saves your interface and chat settings in local storage, preventing bad settings from being loaded from the server.",
+    "version": "8/15/2022"
+}

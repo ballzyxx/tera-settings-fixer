@@ -1,0 +1,15 @@
+{
+    "files": {
+        "README.md": "7ef84e8a7a017a50c6e251c998efa02471fd2db9388891f9fc7764a2b35ba554",
+        "index.js": "234fbadbd55451f509fd00b3d27d6b280c4257273cd8a3aa4758309b7f55db34",
+        "module.json": "4169678f539dcc9c9230fe5bedbce7e2d2d3e27b22c29cbdda220f19ac4ee303"
+    },
+    "defs": {
+        "C_SAVE_CLIENT_ACCOUNT_SETTING": "raw",
+        "C_SAVE_CLIENT_CHAT_OPTION_SETTING": "raw",
+        "S_DECO_UI_INFO": "raw",
+        "S_EXIT": "raw",
+        "S_LOAD_CLIENT_ACCOUNT_SETTING": "raw",
+        "S_REPLY_CLIENT_CHAT_OPTION_SETTING": "raw"
+    }
+}

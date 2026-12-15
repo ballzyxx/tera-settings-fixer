@@ -1,0 +1,4 @@
+# your own settings and saved data (not part of the mod)
+/config.json
+module.config.json
+/saved/
