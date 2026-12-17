@@ -13,6 +13,8 @@ if (!fs.existsSync(SAVED_DIR)) {
 // - files are written to a .tmp file and then renamed, so a crash or a killed Toolbox can't leave a broken file;
 // - a broken file is kept as .corrupted instead of being overwritten;
 // - a saved copy is checked (hex, length) before it is sent to the game; a bad one lets the server's settings through.
+// Later the same day: a saved copy is no longer kept in memory and written again at the next save or exit, so a copy
+// made by Settings Saver's "settings <name>" is not overwritten with the old settings.
 module.exports = function saver(mod) {
 	const dataToSave = {};
 
@@ -62,6 +64,9 @@ module.exports = function saver(mod) {
 			{ ...dataToSave, ...jsonData, "lock": jsonData.lock } :
 			{ ...jsonData, ...dataToSave, "lock": jsonData.lock }
 		);
+
+		// saved: an old copy kept here must not be written again later (over a copy made by Settings Saver)
+		for (const key of Object.keys(dataToSave)) delete dataToSave[key];
 	}
 
 	function accountKnown() {
